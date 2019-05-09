@@ -1,4 +1,4 @@
-**# CUFX Version Nomenclature**
+
 CUFX semantic versioning is a variant of traditional nomenclature and follows a **MAJOR.MINOR** format.
 * MAJOR - version contains incompatible API changes with the prior major version
 * MINOR - version contains added functionality and is backwards-compatible with prior versions and may include backwards-compatible bug fixes.
