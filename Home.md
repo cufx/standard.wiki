@@ -7,3 +7,9 @@
 * Increase speed of delivery of new business functions across the credit union industry
 * Enable application innovation by reducing or eliminating repetitive, time-consuming customizations
 
+
+[CUFX Articles](http://cufxstandards.com/Resources/Articles/tabid/124/Default.aspx)
+[CUFX Presentations page](http://cufxstandards.com/Resources/Presentations/tabid/125/Default.aspx)
+
+
+
