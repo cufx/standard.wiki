@@ -1,3 +1,13 @@
+# Working Groups Meeting Schedule
+
+* 1st and 3rd Wednesday 
+* 2nd and 4th Thursday 
+
+* Web Link: http://cuna.adobeconnect.com/rnvhnsr4mcv5/ 
+* Meeting Start Time :  11:00 am Eastern,  10:00 am Central, 9:00 am Mountain, 8:00 am Pacific
+* Meeting Duration up to 1 hr.
+* Dial in number: 1-888-450-5996 #483897
+
 # Working Group Charter
 
 A Working Group (WG) is comprised of credit union and vendor representatives that come together to achieve a specific deliverable objective, such as building a specification for a particular application or transaction set (e.g., PFM), or to produce a deliverable that further advances the goal of CUFX industry adoption.  
