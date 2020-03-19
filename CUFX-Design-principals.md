@@ -21,4 +21,3 @@ c.	The objectList
 18.	Acronyms should be avoided. 
 19.	Abbreviations should be avoided.
 20.	Xsds names should not include the name list
-1. 
